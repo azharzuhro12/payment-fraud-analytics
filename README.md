@@ -61,7 +61,7 @@ flowchart TD
     D1 --> E1["FastAPI Microservice\nPOST /predict\nReal-Time Scoring (<15ms)"]
     D1 --> E2["Streamlit Analytics Center\n• Dynamic Risk Filters\n• Real-Time Risk Simulator\n• Priority Audit Watchlist"]
     D2 --> E2
-    D2 --> E3["Tableau Public BI\nPackaged Workbook (.twbx)"]
+    D2 --> E3["Tableau Public BI\nLive Interactive Dashboard"]
 ```
 
 ### Alur Data:
@@ -94,7 +94,7 @@ payment-fraud-analytics/
 ├── data/
 │   ├── raw/                             # Data transaksi mentah format Parquet
 │   ├── processed/                       # Dataset rekayasa 27 fitur (Parquet)
-│   └── tableau/                         # Dataset CSV agregasi & Workbook Tableau (.twbx)
+│   └── tableau/                         # Dataset CSV agregasi siap pakai untuk Tableau Public
 ├── models/
 │   ├── fraud_detection_pipeline.joblib  # Pipeline ColumnTransformer + Stacking Ensemble
 │   └── merchant_cluster_model.joblib    # Model StandardScaler + K-Means (k=4) + PCA
